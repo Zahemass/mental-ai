@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "question": "How often do you feel anxious?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 2,
+        "question": "How do you rate your mood in the last week?",
+        "options": [
+            { "text": "Very Good", "value": 1 },
+            { "text": "Good", "value": 2 },
+            { "text": "Okay", "value": 3 },
+            { "text": "Bad", "value": 4 }
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Do you have trouble sleeping?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Do you feel overwhelmed by your responsibilities?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 5,
+        "question": "How often do you feel sad?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Do you find it hard to concentrate?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 7,
+        "question": "How often do you feel irritable?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Do you experience feelings of worthlessness?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 9,
+        "question": "How often do you feel motivated to do things?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Do you feel comfortable talking about your feelings?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Do you often feel lonely?",
+        "options": [
+            { "text": "Never", "value": 1 },
+            { "text": "Sometimes", "value": 2 },
+            { "text": "Often", "value": 3 },
+            { "text": "Always", "value": 4 }
+        ]
+    },
+    {
+        "id": 12,
+        "question": "How do you feel about your relationships?",
+        "options": [
+            { "text": "Very Positive", "value": 1 },
+            { "text": "Positive", "value": 2 },
+            { "text": "Neutral", "value": 3 },
+            { "text": "Negative", "value": 4 }
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Do you feel you have a support system?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    },
+    {
+        "id": 14,
+        "question": "How often do you engage in activities that you enjoy?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    },
+    {
+        "id": 15,
+        "question": "How do you handle stress?",
+        "options": [
+            { "text": "Very Well", "value": 1 },
+            { "text": "Well", "value": 2 },
+            { "text": "Okay", "value": 3 },
+            { "text": "Poorly", "value": 4 }
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Do you often think about the future?",
+        "options": [
+            { "text": "Positively", "value": 1 },
+            { "text": "Negatively", "value": 2 },
+            { "text": "Neutral", "value": 3 },
+            { "text": "Rarely", "value": 4 }
+        ]
+    },
+    {
+        "id": 17,
+        "question": "How often do you express your feelings?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Do you feel fulfilled in your life?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    },
+    {
+        "id": 19,
+        "question": "How often do you practice self-care?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    },
+    {
+        "id": 20,
+        "question": "How often do you seek help when needed?",
+        "options": [
+            { "text": "Always", "value": 1 },
+            { "text": "Often", "value": 2 },
+            { "text": "Sometimes", "value": 3 },
+            { "text": "Never", "value": 4 }
+        ]
+    }
+]

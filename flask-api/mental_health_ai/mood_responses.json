@@ -1,0 +1,82 @@
+{
+    "happy": {
+        "responses": [
+            "You seem to be in a good mood! Keep it up!",
+            "You're radiating positive vibes today!"
+        ],
+        "recommendations": [
+            "Why not celebrate this happiness with your favorite activity?",
+            "Enjoy the moment and share your joy with someone!"
+        ]
+    },
+    "sad": {
+        "responses": [
+            "It looks like you're feeling down. It's okay to have off days.",
+            "You seem a bit sad today. Remember, tough times don't last."
+        ],
+        "recommendations": [
+            "Consider talking to a friend or doing something you enjoy.",
+            "Take some time for yourself, perhaps read a good book."
+        ]
+    },
+    "angry": {
+        "responses": [
+            "It seems you're experiencing some anger. It's important to process these feelings.",
+            "You look upset. It's okay to feel this way, but take time to calm down."
+        ],
+        "recommendations": [
+            "Try deep breathing exercises or a short walk to calm down.",
+            "Take a moment to relax and reflect on what triggered this emotion."
+        ]
+    },
+    "surprised": {
+        "responses": [
+            "You seem surprised! What caught you off guard?",
+            "You look astonished! Something unexpected must have happened."
+        ],
+        "recommendations": [
+            "Take a moment to reflect on what's happening.",
+            "Stay calm and analyze the situation carefully."
+        ]
+    },
+    "neutral": {
+        "responses": [
+            "You appear to be neutral. Sometimes, it's good to take a break.",
+            "You seem at ease, just coasting through the moment."
+        ],
+        "recommendations": [
+            "Engage in a relaxing activity to recharge.",
+            "Take some time to unwind and enjoy your peaceful state."
+        ]
+    },
+    "fear": {
+        "responses": [
+            "You seem fearful, which is a natural emotion.",
+            "It looks like something is worrying you, but remember, you're not alone."
+        ],
+        "recommendations": [
+            "Try to ground yourself with breathing exercises or talk to someone you trust.",
+            "Practice mindfulness or reach out to someone who can offer support."
+        ]
+    },
+    "disgusted": {
+        "responses": [
+            "You look disgusted. It’s important to acknowledge such feelings.",
+            "You seem displeased by something. Take note of what's bothering you."
+        ],
+        "recommendations": [
+            "Perhaps step away from the situation that is causing this emotion.",
+            "Clear your mind and consider what triggered this feeling."
+        ]
+    },
+    "excited": {
+        "responses": [
+            "You look excited! What has made you so enthusiastic?",
+            "You seem thrilled! Keep up this energy!"
+        ],
+        "recommendations": [
+            "Channel this excitement into something productive or fun!",
+            "Share your excitement with others and enjoy the moment!"
+        ]
+    }
+}

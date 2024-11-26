@@ -1,0 +1,52 @@
+{
+    "low": {
+        "responses": [
+            "You seem to be doing well. Keep up the good work!",
+            "You're in a positive state, keep engaging in good activities."
+        ],
+        "recommendations": [
+            "Continue engaging in activities that make you happy.",
+            "Consider rewarding yourself with something enjoyable."
+        ]
+    },
+    "medium": {
+        "responses": [
+            "It looks like you're feeling a bit down.",
+            "You may be experiencing some mixed emotions."
+        ],
+        "recommendations": [
+            "Consider taking a break, talking to a friend, or practicing mindfulness.",
+            "A short walk or meditation might help lift your mood."
+        ]
+    },
+    "high": {
+        "responses": [
+            "It seems like you're struggling with some negative emotions.",
+            "You're facing some emotional difficulties."
+        ],
+        "recommendations": [
+            "Try some relaxation techniques or seek professional help if needed.",
+            "Talk to someone you trust about how you're feeling."
+        ]
+    },
+    "very_low": {
+        "responses": [
+            "You are in a very good mental state. That's fantastic!",
+            "You're feeling great, continue the positivity!"
+        ],
+        "recommendations": [
+            "Keep doing what you're doing and share your positivity with others.",
+            "Consider starting a new project to channel your energy."
+        ]
+    },
+    "very_high": {
+        "responses": [
+            "It appears you're in a very challenging place right now.",
+            "You're going through some tough emotions."
+        ],
+        "recommendations": [
+            "It's crucial to seek help from loved ones or professionals.",
+            "Take care of yourself by reaching out to those who can help."
+        ]
+    }
+}
